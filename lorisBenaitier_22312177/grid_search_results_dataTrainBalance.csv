@@ -1,0 +1,2 @@
+name,best_params,accuracy,precision,recall,f1_score,time_taken
+SVC,"{'model__C': 0.1, 'model__gamma': 'scale', 'model__kernel': 'linear'}",0.5588235294117647,0.5350928271563737,0.5588235294117647,0.5417640129359006,354.9446954727173
